@@ -1,6 +1,4 @@
-# Bacterial Draft Genome assemble
 11-20-2018 Qiyun Liang 
-
 ## 01-Sequencing
 
 Genome DNA was extracted using OMEGA tips. Shotgun sequencing of extracted DNA was performed with Illumina HiSeq PE150 platform with 350-bp insert size at Novogene Corporation (Tianjin Sequencing Center, China).
